@@ -1,0 +1,59 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment/secrets
+.env
+.env.*
+!.env.example
+
+# Generated backend files
+backend/uploads/
+backend/outputs/
+
+# Video datasets
+*.mp4
+*.avi
+*.mov
+
+# Datasets
+dataset/
+datasets/
+data/
+left_limp/
+right_limp/
+
+# Large ML files
+*.h5
+*.hdf5
+*.onnx
+*.pt
+*.pth
+
+# Python model/data files
+*.pkl
+*.pickle
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
