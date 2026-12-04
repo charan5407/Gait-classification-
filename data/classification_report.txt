@@ -1,0 +1,70 @@
+GAITSCREEN AI CLINICAL PRODUCTION BENCHMARK REPORT
+===========================================================================
+
+Total Evaluated Samples: 10657 (Normal: 3293, Abnormal: 7364)
+Training Weight Focus: 70.0% Abnormal Pathology / 30.0% Normal Baseline
+Validation Architecture: Stratified Group 5-Fold CV (by patient subject, ZERO leakage)
+Biometric Marker Count: 70 upright-aligned side-aware features
+Dual Architecture: MediaPipe GBDT Ensemble (CatBoost+LGBM+XGB+RF) + Deep Spatio-Temporal Transformer
+
+MODEL BENCHMARK COMPARISON:
+---------------------------------------------------------------------------
+Model: Random Forest                   
+  Accuracy:  78.19% (±5.99%)
+  Precision: 79.24%
+  Recall:    92.91%
+  F1-Score:  0.854
+  ROC-AUC:   0.8375
+
+Model: XGBoost                         
+  Accuracy:  79.71% (±6.50%)
+  Precision: 80.86%
+  Recall:    92.49%
+  F1-Score:  0.862
+  ROC-AUC:   0.8465
+
+Model: LightGBM                        
+  Accuracy:  79.87% (±6.20%)
+  Precision: 80.95%
+  Recall:    92.61%
+  F1-Score:  0.863
+  ROC-AUC:   0.8384
+
+Model: CatBoost                        
+  Accuracy:  79.61% (±5.82%)
+  Precision: 80.41%
+  Recall:    93.00%
+  F1-Score:  0.861
+  ROC-AUC:   0.8401
+
+Model: Meta-Ensemble                   
+  Accuracy:  79.72% (±6.03%)
+  Precision: 80.67%
+  Recall:    92.86%
+  F1-Score:  0.862
+  ROC-AUC:   0.8489
+
+Model: Deep Spatio-Temporal Transformer
+  Accuracy:  80.24% (±5.46%)
+  Precision: 83.91%
+  Recall:    89.00%
+  F1-Score:  0.861
+  ROC-AUC:   0.8630
+
+Model: Clinical Hybrid Meta-Learner    
+  Accuracy:  82.19% (±5.90%)
+  Precision: 83.59%
+  Recall:    92.80%
+  F1-Score:  0.877
+  ROC-AUC:   0.8727
+
+DETAILED CLASSIFICATION METRICS (HYBRID META-LEARNER):
+---------------------------------------------------------------------------
+                precision    recall  f1-score   support
+
+Healthy Normal       0.79      0.58      0.67      3293
+Gait Pathology       0.83      0.93      0.88      7364
+
+      accuracy                           0.82     10657
+     macro avg       0.81      0.75      0.77     10657
+  weighted avg       0.82      0.82      0.81     10657

@@ -1,4 +1,4 @@
-# Python
+# Python & Caches
 .venv/
 venv/
 env/
@@ -6,54 +6,56 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
+catboost_info/
 
-# Node
+# Node / Build artifacts
 node_modules/
 dist/
 build/
 
-# Environment/secrets
+# Environment & Secrets
 .env
 .env.*
 !.env.example
 
-# Generated backend files
-backend/uploads/
-backend/outputs/
-
-# Video datasets
+# Video Datasets, Uploads & Scratch Files
 *.mp4
 *.avi
 *.mov
-
-# Datasets
+*.mkv
+*.webm
+temp_uploads/
+augmented_videos/
+gait dataset/
+GAVD Data/
 dataset/
 datasets/
-data/
 left_limp/
 right_limp/
+scratch_*.jpg
+scratch_*.png
 
-# Large ML files
-*.h5
-*.hdf5
-*.onnx
-*.pt
-*.pth
+# Data caches & large manifests (keep validation curves & text report)
+data/*
+!data/*.png
+!data/classification_report.txt
 
-# Python model/data files
-*.pkl
-*.pickle
+# Large ML Models & Binary Weights (>100MB GitHub limit / regenerated locally)
+models/*.joblib
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.h5
+models/*.hdf5
+models/*.pkl
+models/*.pickle
+models/*.task
 
-# IDE
+# IDE & OS
 .vscode/
 .idea/
-
-# Logs
 *.log
-
-# Jupyter
 .ipynb_checkpoints/
-
-# OS
 .DS_Store
 Thumbs.db

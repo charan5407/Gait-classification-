@@ -1,7 +1,0 @@
-fastapi>=0.115
-uvicorn[standard]>=0.30
-python-multipart>=0.0.9
-tensorflow>=2.12
-mediapipe==0.10.14
-opencv-python>=4.8
-numpy>=1.24
